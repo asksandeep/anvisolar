@@ -78,7 +78,7 @@
   calculate();
 
   /* ---------- Quick contact form ---------- */
-  var WA_NUMBER = '919422122008'; // replace with your WhatsApp number, country code first, digits only
+  var WA_NUMBER = '917058833107'; // replace with your WhatsApp number, country code first, digits only
   var form = document.getElementById('quickForm');
 
   function flag(fieldId, errId, bad) {
