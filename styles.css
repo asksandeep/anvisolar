@@ -219,7 +219,7 @@ input[type="range"] { width: 100%; accent-color: var(--amber); }
 .footer-col { flex: 1 1 160px; display: flex; flex-direction: column; gap: 10px; font-size: 15px; }
 .footer-title { color: #fff; font-weight: 600; }
 .footer-col a:hover { color: #fff; }
-.footer-bottom { max-width: var(--max); margin: 40px auto 0; padding-top: 20px; border-top: 1px solid #2A5D61; font-size: 13px; }
+.footer-bottom { max-width: var(--max); margin: 40px auto 0; padding-top: 20px; border-top: 1px solid rgba(255, 255, 255, 0.1); font-size: 13px; }
 
 /* ---------- Responsive ---------- */
 @media (max-width: 900px) {
