@@ -77,6 +77,8 @@
 
   calculate();
 
+
+
   /* ---------- Quick contact form ---------- */
   var WA_NUMBER = '917058833107'; // replace with your WhatsApp number, country code first, digits only
   var form = document.getElementById('quickForm');
@@ -90,7 +92,8 @@
     e.preventDefault();
     var name = document.getElementById('qName').value.trim();
     var phone = document.getElementById('qPhone').value.replace(/[\s-]/g, '').replace(/^(\+91|0)/, '');
-    var type = document.getElementById('qType').value;
+    var typeEl = form.querySelector('input[name="type"]:checked');
+    var type = typeEl ? typeEl.value : 'Home';
     var bill = document.getElementById('qBill').value.trim();
     var msg = document.getElementById('qMsg').value.trim();
 
